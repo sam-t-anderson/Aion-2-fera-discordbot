@@ -1,6 +1,6 @@
 # Pinned by digest, so every build uses the same image: Dependabot proposes each new build of 3.12-slim
 # (Python patch releases, Debian security fixes) as a pull request (.github/dependabot.yml).
-FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+FROM python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
 WORKDIR /app
 # The bot starts as root, gives the mounted data folder to this user and then runs as it (privileges.py).
 # uid 1000 is usually the host's first account, so the data folder stays easy to back up there.
